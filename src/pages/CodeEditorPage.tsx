@@ -190,7 +190,7 @@ export const CodeEditorPage: React.FC = () => {
                   <svg className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
-                  <div>
+                  <div className="break-words overflow-wrap-anywhere">
                     <div className="text-sm font-semibold text-red-800">Render Error</div>
                     <div className="text-sm text-red-700 mt-1">{error}</div>
                   </div>
@@ -198,7 +198,7 @@ export const CodeEditorPage: React.FC = () => {
               </div>
             ) : (
               <div className="prose max-w-none">
-                <pre className="whitespace-pre-wrap font-mono text-sm bg-gray-50 p-4 rounded-lg border border-gray-200">
+                <pre className="whitespace-pre-wrap font-mono text-sm bg-gray-50 p-4 rounded-lg border border-gray-200 break-words overflow-wrap-anywhere">
                   {output || 'Output will appear here... (auto-renders after 500ms)'}
                 </pre>
               </div>
